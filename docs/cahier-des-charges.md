@@ -66,7 +66,7 @@ Lourd : gradient boosting (LightGBM), pour vérifier si la complexité paie.
 
 Jalons : 16 décembre : ce cahier des charges ; 29 janvier : pipeline de nettoyage, cibles construites, logistique contre la règle naïve (part de passoires trouvées avec 10% de diagnostics, PR-AUC) ; veille de la soutenance : LightGBM, calibration, audit des garde-fous et liste priorisée, avec la simulation du gain pour plusieurs budgets.
 
-Rôles : Données, Modèle, Revue. À deux, celui qui ne tient pas le modèle tient les données et relit le travail de l'autre ; les rôles s'échangent à chaque jalon.
+Rôles : Données, Modèle, Revue.
 
 | Jalon | Données | Modèle | Revue |
 | --- | --- | --- | --- |
