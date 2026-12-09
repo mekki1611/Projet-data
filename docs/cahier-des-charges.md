@@ -3,7 +3,7 @@
 ## La question
 Quels logements sans DPE valide le directeur du patrimoine de ce bailleur doit-il faire diagnostiquer en priorité, pour repérer ceux qui seront interdits à la location en 2028 ou 2034, sans diagnostics inutiles ?
 ## 1. La décision
-
+Classer les logements sans DPE valide du plus probable au moins probable d'être une passoire. Le directeur du patrimoine fait diagnostiquer le haut de la liste en premier, dans la limite de son budget annuel de diagnostics. Le modèle ne remplace pas le DPE : il fixe seulement l'ordre de passage du diagnostiqueur.
 ## 2. La cible
 Passoire_2034 = 1 si l'étiquette DPE est E, F ou G ;
 Passoire_2028 = 1 si l'étiquette DPE est F ou G ;
@@ -49,9 +49,21 @@ récent en outre-mer (exclu, 3,5 % du parc)
 - Biais : DPE récents inégalement répartis (41 % des logements en PACA, 68 % en Normandie).
 
 ## 6. Le plan
+Naïf : classer par époque de construction, avec le taux historique de passoires par époque et par type de construction (la règle « les plus anciens d'abord »).
+Meilleur : régression logistique sur les caractéristiques du logement et sa localisation (jalon 2).
+Lourd : gradient boosting (LightGBM), pour vérifier si la complexité paie.
+Jalons : 16 décembre : ce cahier des charges ; 29 janvier : pipeline de nettoyage, cibles construites, logistique contre la règle naïve (passoires pour 1 000 diagnostics, PR-AUC, Brier) ; veille de la soutenance : LightGBM, calibration, audit des garde-fous et liste priorisée, avec la simulation du gain pour plusieurs budgets.
+Rôles : Données, Modèle, Revue. À deux, celui qui ne tient pas le modèle tient les données et relit le travail de l'autre ; les rôles s'échangent à chaque jalon.
+
+| Jalon | Données | Modèle | Revue |
+| --- | --- | --- | --- |
+| 16 décembre | Mohamed | Mekki | Mohamed |
+| 29 janvier | Mekki | Mohamed | Mekki |
+| Soutenance | Mohamed | Mekki | Mohamed |
 
 ## Qui nous sommes
 
 ### La persona
-
+La cellule data de la direction du patrimoine d'Habitat Horizon, bailleur social fictif. Elle travaille pour le directeur du patrimoine, qui arrête chaque année le programme de diagnostics. C'est lui qui signe le seuil, le budget de diagnostics et les garde-fous.
 ### Les vraies personnes
+Mohamed Sahraoui : Après deux ans de classes préparatoires MPSI/MP au lycée Carnot de Dijon, je suis en cycle ingénieur à Centrale Méditerranée depuis 2024, en spécialisation data. J'ai fait un stage de recherche de février à juin 2026 à l'Université de Malaya, en Malaisie, sur le suivi des inondations par imagerie satellite, où j'ai travaillé sur des données spatiales. J'ai aussi mené un projet de deep learning en imagerie médicale. Je vise le métier de data scientist. J'ai choisi cette filière appliquer la data à des décisions concrètes en entreprise, plutôt que de faire de la recherche qui m'intéresse moins, entre autre. Centres d'intérêt : [à compléter].
