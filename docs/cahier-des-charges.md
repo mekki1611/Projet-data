@@ -12,8 +12,16 @@ Prédite quand on fixe l'ordre des diagnostics ;
 Connue une fois le DPE réalisé ; 
 Ne capture ni la consommation réelle, ni les travaux faits après le diagnostic.
 ## 3. La métrique
-
-## 4. Les garde-fous
+Pour le directeur du patrimoine : part des vraies passoires trouvées en
+faisant diagnostiquer d'abord les 10 % de logements classés les plus à
+risque. 
+Seuil d'utilité :
+- sans rien faire (ordre quelconque), ces 10 % de diagnostics trouvent
+  10 % des passoires, pour 2028 comme pour 2034 ;
+- avec la règle simple « les logements les plus anciens d'abord », ils trouvent 31 %
+  des passoires 2028 et 23 % des passoires 2034 ;
+- le modèle n'est utile que s'il fait mieux que cette règle.
+Pour le modèle : PR-AUC, calculée sur la validation, adaptée aux classes rares (3 % de passoires 2028, 13 % de passoires 2034).
 
 ## 5. Les données
 
