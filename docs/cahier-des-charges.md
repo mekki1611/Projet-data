@@ -25,6 +25,18 @@ Pour le modèle : PR-AUC, calculée sur la validation, adaptée aux classes rare
 
 ## 4. Les garde-fous
 
+Variables interdites : aucune donnée sur les locataires (le RPLS décrit
+des logements : pas de variable protégée, pas de donnée nominative).
+Fuites : l'étiquette GES et la date du DPE n'entrent pas dans le modèle ;
+elles n'existent qu'une fois le DPE réalisé. La date sert seulement à
+choisir les logements d'apprentissage.
+Personnes protégées : les ménages en QPV, les plus modestes. On vérifie
+que le modèle trouve autant de passoires en QPV qu'ailleurs, pour ne pas
+les reléguer en fin de liste.
+Le modèle ne déclare jamais un logement conforme : il fixe un ordre de
+diagnostic, seul le DPE tranche.
+Signé : le directeur du patrimoine, qui peut suspendre l'outil.
+
 ## 5. Les données
 
 ## 6. Le plan
