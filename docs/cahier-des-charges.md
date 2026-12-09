@@ -50,9 +50,13 @@ récent en outre-mer (exclu, 3,5 % du parc)
 
 ## 6. Le plan
 Naïf : classer par époque de construction, avec le taux historique de passoires par époque et par type de construction (la règle « les plus anciens d'abord »).
+
 Meilleur : régression logistique sur les caractéristiques du logement et sa localisation (jalon 2).
+
 Lourd : gradient boosting (LightGBM), pour vérifier si la complexité paie.
+
 Jalons : 16 décembre : ce cahier des charges ; 29 janvier : pipeline de nettoyage, cibles construites, logistique contre la règle naïve (passoires pour 1 000 diagnostics, PR-AUC, Brier) ; veille de la soutenance : LightGBM, calibration, audit des garde-fous et liste priorisée, avec la simulation du gain pour plusieurs budgets.
+
 Rôles : Données, Modèle, Revue. À deux, celui qui ne tient pas le modèle tient les données et relit le travail de l'autre ; les rôles s'échangent à chaque jalon.
 
 | Jalon | Données | Modèle | Revue |
