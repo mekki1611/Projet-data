@@ -9,7 +9,7 @@ Quels logements sans DPE valide le directeur du patrimoine de ce bailleur doit-i
 - Quoi : pour chaque logement sans DPE valide, le faire diagnostiquer en
   priorité, ou plus tard.
 - Agir pour rien : diagnostiquer en priorité un logement sans risque,
-  environ 150 € dépensés au lieu d'un logement à risque.
+  environ 150 € dépensés (prix du diagnostic) au lieu d'un logement à risque.
 - Ne pas agir à temps : une passoire découverte trop tard ne peut plus
   être relouée. Par exemple, il est interdit de louer une passoire 2028 en 2028, soit une perte d'environ 4 900 € de loyer perdu par an (6,76 €/m²,
   60 m²), plus des travaux en urgence.
