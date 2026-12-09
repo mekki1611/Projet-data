@@ -58,7 +58,7 @@ récent en outre-mer (exclu, 3,5 % du parc)
 - Biais : DPE récents inégalement répartis (41 % des logements en PACA, 68 % en Normandie).
 
 ## 6. Le plan
-Naïf : Naïf : diagnostiquer d'abord les 10 % de logements les plus anciens (31 % des passoires 2028 et 23 % des passoires 2034 trouvées).
+Naïf : diagnostiquer d'abord les 10 % de logements les plus anciens (31 % des passoires 2028 et 23 % des passoires 2034 trouvées).
 
 Meilleur : régression logistique sur les caractéristiques du logement et sa localisation (jalon 2).
 
