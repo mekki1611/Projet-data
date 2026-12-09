@@ -5,8 +5,9 @@ Quels logements sans DPE valide le directeur du patrimoine de ce bailleur doit-i
 ## 1. La décision
 
 ## 2. La cible
-Passoires_2034 = 1 si l'étiquette DPE est E, F ou G ;
+Passoire_2034 = 1 si l'étiquette DPE est E, F ou G ;
 Passoire_2028 = 1 si l'étiquette DPE est F ou G ;
+Calculées à partir de la colonne « Etiquette DPE Energie » du RPLS, pour les DPE réalisés depuis juillet 2021 (méthode actuelle) ;
 Prédite quand on fixe l'ordre des diagnostics ; 
 Connue une fois le DPE réalisé ; 
 Ne capture ni la consommation réelle, ni les travaux faits après le diagnostic.
