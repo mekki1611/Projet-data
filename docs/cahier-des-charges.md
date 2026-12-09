@@ -2,8 +2,17 @@
 
 ## La question
 Quels logements sans DPE valide le directeur du patrimoine de ce bailleur doit-il faire diagnostiquer en priorité, pour repérer ceux qui seront interdits à la location en 2028 ou 2034, sans diagnostics inutiles ?
+
 ## 1. La décision
-Classer les logements sans DPE valide du plus probable au moins probable d'être une passoire. Le directeur du patrimoine fait diagnostiquer le haut de la liste en premier, dans la limite de son budget annuel de diagnostics. Le modèle ne remplace pas le DPE : il fixe seulement l'ordre de passage du diagnostiqueur.
+- Qui : le directeur du patrimoine du bailleur, quand il établit son
+  programme de diagnostics avec un budget limité.
+- Quoi : pour chaque logement sans DPE valide, le faire diagnostiquer en
+  priorité, ou plus tard.
+- Agir pour rien : diagnostiquer en priorité un logement sans risque,
+  environ 150 € dépensés au lieu d'un logement à risque.
+- Ne pas agir à temps : une passoire découverte trop tard ne peut plus
+  être relouée. Par exemple, il est interdit de louer une passoire 2028 en 2028, soit une perte d'environ 4 900 € de loyer perdu par an (6,76 €/m²,
+  60 m²), plus des travaux en urgence.
 ## 2. La cible
 Passoire_2034 = 1 si l'étiquette DPE est E, F ou G ;
 Passoire_2028 = 1 si l'étiquette DPE est F ou G ;
