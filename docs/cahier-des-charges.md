@@ -23,6 +23,8 @@ Seuil d'utilité :
 - le modèle n'est utile que s'il fait mieux que cette règle.
 Pour le modèle : PR-AUC, calculée sur la validation, adaptée aux classes rares (3 % de passoires 2028, 13 % de passoires 2034).
 
+## 4. Les garde-fous
+
 ## 5. Les données
 
 ## 6. Le plan
